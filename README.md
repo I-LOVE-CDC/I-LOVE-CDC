@@ -17,8 +17,7 @@ I work at the intersection of **AI-Driven Drug Discovery (AIDD)** and **DNA-Enco
 ### Selected Publication
 
 - **Targeted Protein Degradation and Delivery Strategies in the Context of Neurological Disorders**  
-  *Co-author (2nd Author), Accepted (2026)* — Review on TPD modalities and CNS drug delivery strategies.
-
+  
 ---
 
 ### Technical Stack
