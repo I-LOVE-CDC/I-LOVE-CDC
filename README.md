@@ -2,7 +2,7 @@
 
 **Pharmacy Undergraduate @ Sichuan University (2023–2027) → Incoming Graduate Student @ Shanghai Institute of Materia Medica (SIMM), CAS**
 
-I work at the intersection of **AI-Driven Drug Discovery (AIDD)** and **DNA-Encoded Libraries (DEL)**, bridging wet-lab medicinal chemistry & pharmaceutics logic with machine learning and generative modeling (**Wet-Dry Bridge**).
+I work at the intersection of **AI-Driven Drug Discovery (AIDD)** and **DNA-Encoded Libraries (DEL)**, bridging wet-lab medicinal chemistry & pharmaceutics logic with machine learning and generative modeling.
 
 ---
 
