@@ -9,8 +9,8 @@ I work at the intersection of **AI-Driven Drug Discovery (AIDD)** and **DNA-Enco
 ### Research Interests
 
 - **AIDD & DNA-Encoded Libraries (DEL)**: Denoising, enrichment modeling, and closed-loop ML-guided hit discovery from real-world DEL screening data
-- **Cyclic Peptides & Non-Canonical Amino Acids (ncAA)**: Structure-aware screening, generative design, and conformational filtering (e.g., GPC3-targeting cyclic peptides)
-- **Targeted Protein Degradation (TPD)**: Data-driven design and delivery strategies for bifunctional molecules (PROTACs, molecular glues)
+- **Cyclic Peptides & Non-Canonical Amino Acids (ncAA)**: Structure-aware screening, generative design, and conformational filtering 
+- **Targeted Protein Degradation (TPD)**: Data-driven design and delivery strategies for bifunctional molecules 
 
 ---
 
