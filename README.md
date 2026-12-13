@@ -1,4 +1,4 @@
-# Fanhao (Justin) Tang
+# Fanhao Tang
 
 **Pharmacy Undergraduate @ Sichuan University (2023–2027) → Incoming Graduate Student @ Shanghai Institute of Materia Medica (SIMM), CAS**
 
